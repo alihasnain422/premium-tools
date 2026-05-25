@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Premium AI Tools Store</title>
+    <meta
+      name="description"
+      content="Buy premium AI and creator tools including ChatGPT Pro, VEO 3, Google Flow, CapCut Pro, Claude Pro, ElevenLabs Pro, Gemini Pro, and on-demand software access."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="light-sweep" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Premium Tools Store home">
+        <span class="brand-mark">
+          <img src="assets/premium-tools-logo.jpg" alt="" />
+        </span>
+        <span>
+          <strong>Premium Tools</strong>
+          <small>Trusted digital access</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#tools">Tools</a>
+        <a href="#on-demand">On-demand</a>
+        <a href="#proof">Why us</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <a class="header-action" data-action="whatsapp" href="#">Order on WhatsApp</a>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Premium AI, editing, design, and work tools</p>
+          <h1>Get the pro tools your work needs, delivered fast.</h1>
+          <p class="hero-text">
+            ChatGPT Pro, VEO 3, Google Flow, CapCut Pro, Claude Pro, ElevenLabs Pro, Gemini Pro, and
+            many other premium AI tools are available with support, setup help, and on-demand sourcing.
+          </p>
+
+          <div class="hero-actions">
+            <a class="primary-btn" data-action="whatsapp" href="#">Buy Now</a>
+            <a class="secondary-btn" href="#tools">View Tools</a>
+            <a class="icon-btn" data-action="facebook" href="#" aria-label="Open Facebook page">
+              <span>f</span>
+            </a>
+          </div>
+
+          <div class="trust-strip" aria-label="Store highlights">
+            <span>Fast delivery</span>
+            <span>Verified access</span>
+            <span>After-sale support</span>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-label="Featured premium tool display">
+          <div class="orbital-display">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="tool-core">
+              <img class="core-logo" src="assets/premium-tools-logo.jpg" alt="Premium Tools logo" />
+              <span>PRO</span>
+              <strong>AI TOOLKIT</strong>
+              <small>Premium Access</small>
+            </div>
+            <div class="floating-chip chip-one">ChatGPT Pro</div>
+            <div class="floating-chip chip-two">VEO 3</div>
+            <div class="floating-chip chip-three">CapCut Pro</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="tools">
+        <div class="section-heading">
+          <p class="eyebrow">Ready-to-order tools</p>
+          <h2>Popular premium access</h2>
+          <p>Every card has a direct order action that opens WhatsApp with the selected tool already written.</p>
+        </div>
+
+        <div class="tool-grid">
+          <article class="tool-card" data-product="ChatGPT Pro">
+            <div class="tool-icon">GPT</div>
+            <h3>ChatGPT Pro</h3>
+            <p>Advanced AI help for writing, coding, research, business planning, and daily productivity.</p>
+            <button type="button" class="card-action" data-order="ChatGPT Pro">Order ChatGPT Pro</button>
+          </article>
+
+          <article class="tool-card" data-product="VEO 3">
+            <div class="tool-icon">V3</div>
+            <h3>VEO 3</h3>
+            <p>Premium video and AI media access for creators, editors, marketers, and content teams.</p>
+            <button type="button" class="card-action" data-order="VEO 3">Order VEO 3</button>
+          </article>
+
+          <article class="tool-card" data-product="Google Flow">
+            <div class="tool-icon">GF</div>
+            <h3>Google Flow</h3>
+            <p>AI video creation workflow access for cinematic prompts, creative scenes, and fast production.</p>
+            <button type="button" class="card-action" data-order="Google Flow">Order Google Flow</button>
+          </article>
+
+          <article class="tool-card" data-product="CapCut Pro">
+            <div class="tool-icon">CC</div>
+            <h3>CapCut Pro</h3>
+            <p>Professional editing features, templates, export options, and creator-ready workflow support.</p>
+            <button type="button" class="card-action" data-order="CapCut Pro">Order CapCut Pro</button>
+          </article>
+
+          <article class="tool-card" data-product="Claude Pro">
+            <div class="tool-icon">CL</div>
+            <h3>Claude Pro</h3>
+            <p>Premium AI assistant access for writing, study, coding, long documents, and business work.</p>
+            <button type="button" class="card-action" data-order="Claude Pro">Order Claude Pro</button>
+          </article>
+
+          <article class="tool-card" data-product="ElevenLabs Pro">
+            <div class="tool-icon">EL</div>
+            <h3>ElevenLabs Pro</h3>
+            <p>Professional AI voice generation for voiceovers, content, ads, narration, and audio projects.</p>
+            <button type="button" class="card-action" data-order="ElevenLabs Pro">Order ElevenLabs Pro</button>
+          </article>
+
+          <article class="tool-card" data-product="Gemini Pro">
+            <div class="tool-icon">GM</div>
+            <h3>Gemini Pro</h3>
+            <p>Google AI premium access for research, documents, creative work, productivity, and learning.</p>
+            <button type="button" class="card-action" data-order="Gemini Pro">Order Gemini Pro</button>
+          </article>
+
+          <article class="tool-card" data-product="Canva Pro">
+            <div class="tool-icon">CV</div>
+            <h3>Canva Pro</h3>
+            <p>Design posters, thumbnails, business graphics, social posts, presentations, and brand kits.</p>
+            <button type="button" class="card-action" data-order="Canva Pro">Order Canva Pro</button>
+          </article>
+
+          <article class="tool-card" data-product="Midjourney">
+            <div class="tool-icon">MJ</div>
+            <h3>Midjourney</h3>
+            <p>Create premium AI visuals for ads, designs, concepts, thumbnails, and product campaigns.</p>
+            <button type="button" class="card-action" data-order="Midjourney">Order Midjourney</button>
+          </article>
+
+          <article class="tool-card" data-product="Grammarly">
+            <div class="tool-icon">GR</div>
+            <h3>Grammarly</h3>
+            <p>Writing assistance for emails, documents, assignments, proposals, and professional content.</p>
+            <button type="button" class="card-action" data-order="Grammarly">Order Grammarly</button>
+          </article>
+
+          <article class="tool-card" data-product="On-demand Tools">
+            <div class="tool-icon">OD</div>
+            <h3>On-demand Tools</h3>
+            <p>Request any premium AI, editing, study, business, VPN, SEO, or productivity tool you need.</p>
+            <button type="button" class="card-action" data-order="On-demand Tools">Request Any Tool</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split-section" id="on-demand">
+        <div>
+          <p class="eyebrow">Need something else?</p>
+          <h2>On-demand premium tools</h2>
+          <p>
+            If you need another AI, editing, design, SEO, study, business, VPN, or productivity tool, send the
+            name and required plan. We will check availability and reply with options.
+          </p>
+        </div>
+        <form class="request-panel" id="request-form">
+          <label>
+            Tool name
+            <input id="tool-name" name="tool" type="text" placeholder="Example: ElevenLabs, Runway, Jasper" required />
+          </label>
+          <label>
+            Required duration
+            <select id="tool-duration" name="duration">
+              <option>1 month</option>
+              <option>3 months</option>
+              <option>6 months</option>
+              <option>1 year</option>
+            </select>
+          </label>
+          <label>
+            Notes
+            <textarea id="tool-notes" name="notes" placeholder="Write plan, country, budget, or account requirements"></textarea>
+          </label>
+          <button type="submit" class="primary-btn">Request on WhatsApp</button>
+        </form>
+      </section>
+
+      <section class="section proof" id="proof">
+        <div class="proof-item">
+          <strong>01</strong>
+          <h3>Direct ordering</h3>
+          <p>Product buttons open WhatsApp with the exact tool name so buyers can place orders quickly.</p>
+        </div>
+        <div class="proof-item">
+          <strong>02</strong>
+          <h3>Clean premium look</h3>
+          <p>3D motion, glass highlights, and cursor-follow lighting make the store feel modern and high value.</p>
+        </div>
+        <div class="proof-item">
+          <strong>03</strong>
+          <h3>Support ready</h3>
+          <p>FAQ and contact actions are built for customers who need help before and after purchase.</p>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq">
+        <div class="section-heading">
+          <p class="eyebrow">Buyer questions</p>
+          <h2>Quick answers</h2>
+        </div>
+        <details>
+          <summary>How do customers place an order?</summary>
+          <p>They press any order button and WhatsApp opens with a prepared message for that tool.</p>
+        </details>
+        <details>
+          <summary>Can customers request tools not shown here?</summary>
+          <p>Yes. The on-demand form sends the tool name, duration, and notes directly to WhatsApp.</p>
+        </details>
+        <details>
+          <summary>Can pricing be added?</summary>
+          <p>Yes. Prices, packages, delivery time, and guarantees can be added when you provide the details.</p>
+        </details>
+      </section>
+    </main>
+
+    <a class="floating-whatsapp" data-action="whatsapp" href="#" aria-label="Chat on WhatsApp">
+      <span>WA</span>
+    </a>
+
+    <footer class="site-footer">
+      <p>Premium Tools Store. AI, creator, design, and productivity tools on demand.</p>
+      <div>
+        <a data-action="whatsapp" href="#">WhatsApp</a>
+        <a data-action="facebook" href="#">Facebook</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
